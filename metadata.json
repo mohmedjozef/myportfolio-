@@ -1,0 +1,1981 @@
+{
+  "heroTitle": "Mohamed Jozef",
+  "heroSubtitle": "3D & 2D Motion Graphics Artist",
+  "heroReel": "",
+  "heroBackground": "./assets/site-assets/1772836780639-rl4c.gif",
+  "heroScrollText": "Scroll to explore",
+  "heroShowreelText": "Watch Showreel",
+  "siteLogo": "./assets/site-assets/1772853311945-91r4.png",
+  "heroPrimaryColor": "#e60050",
+  "heroHoverColor": "#ff528e",
+  "showreel": {
+    "id": "showreel-page",
+    "title": "Showreel",
+    "slug": "showreel",
+    "category": "Showreel",
+    "description": "A collection of our best work.",
+    "thumbnail": "",
+    "year": "2025",
+    "blocks": [
+      {
+        "id": "block-1773598634511",
+        "type": "text-block",
+        "data": {
+          "heading": "3D Motion",
+          "body": ""
+        }
+      },
+      {
+        "id": "block-1773598634510",
+        "type": "vimeo-embed",
+        "data": {
+          "url": "https://youtu.be/noY0yOOjBaQ?si=g93xJGQPIGXuhDxE",
+          "caption": ""
+        }
+      },
+      {
+        "id": "block-1773598634512",
+        "type": "text-block",
+        "data": {
+          "heading": "2D Animation",
+          "body": ""
+        }
+      },
+      {
+        "id": "block-1773598634513",
+        "type": "vimeo-embed",
+        "data": {
+          "url": "https://vimeo.com/390145963?fl=pl&fe=sh",
+          "caption": ""
+        }
+      },
+      {
+        "id": "block-1773598634514",
+        "type": "text-block",
+        "data": {
+          "heading": "2D Motion",
+          "body": ""
+        }
+      },
+      {
+        "id": "block-1773598634515",
+        "type": "vimeo-embed",
+        "data": {
+          "url": "https://vimeo.com/320916601?fl=pl&fe=sh",
+          "caption": ""
+        }
+      },
+      {
+        "id": "block-1773598634516",
+        "type": "text-block",
+        "data": {
+          "heading": "Thank You",
+          "body": ""
+        }
+      }
+    ],
+    "contentSpacing": 0,
+    "blockRadius": 0,
+    "blockPadding": 20,
+    "blockBorderColor": "#121212"
+  },
+  "projectsLabel": "Portfolio",
+  "projectsTitle": "Latest work",
+  "projectsViewAllText": "View All Work",
+  "projects": [],
+  "aboutLabel": "me",
+  "aboutTitle": "About",
+  "aboutText": "I’m a motion graphics artist based in Egypt, specializing in dynamic 2D and 3D animations, explainer videos, intros/outros, product revealers, character animations, logo animations, and slideshow videos. My work also extends to fluid simulations, adding realism and energy to digital experiences.\nWith mastery of Cinema 4D, Adobe Creative Suite, Ai Pipeline, and advanced plugins, I deliver visually striking projects that blend creativity with technical precision. Motion graphics, for me, is more than design—it’s storytelling in motion, crafted to engage, impress, and leave a lasting impact.",
+  "aboutStats": [
+    {
+      "id": "stat-1",
+      "value": "2000+",
+      "label": "Projects"
+    },
+    {
+      "id": "stat-2",
+      "value": "500+",
+      "label": "clients"
+    },
+    {
+      "id": "stat-3",
+      "value": "16yr",
+      "label": "Experience"
+    }
+  ],
+  "myWorkLabel": "Explore",
+  "myWorkTitle": "My Work",
+  "myWorkProjects": [
+    {
+      "id": "proj-1772780998858",
+      "title": "SkyNews Arabia",
+      "slug": "skynews-arabia",
+      "category": "3D Motion",
+      "description": "TV Program package",
+      "thumbnail": "./assets/skynews-arabia/1772782186999-txv4.jpg",
+      "year": "2024",
+      "blocks": [
+        {
+          "id": "block-1772831613336",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/skynews-arabia/1772831920972-tad3.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772831613337",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "TV Program Full Package."
+          }
+        },
+        {
+          "id": "block-1772831613332",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/skynews-arabia/1772831706912-hj3e.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772831613333",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/skynews-arabia/1772831719435-c5ix.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772831613334",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/skynews-arabia/1772831738506-cogm.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772831613335",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/skynews-arabia/1772831775336-juap.png",
+              "./assets/skynews-arabia/1772831780091-lk0l.png",
+              "./assets/skynews-arabia/1772831786246-6gui.png",
+              "./assets/skynews-arabia/1772831846741-a38c.png",
+              "./assets/skynews-arabia/1772831853858-fbe9.png",
+              "./assets/skynews-arabia/1772831872204-axxl.png",
+              "./assets/skynews-arabia/1772831875787-23nl.png",
+              "./assets/skynews-arabia/1772831878690-ffr0.png",
+              "./assets/skynews-arabia/1772831885205-xy5z.png",
+              "./assets/skynews-arabia/1772831888315-xi45.png"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1772831613338",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832277287-dcs9.mp4",
+            "caption": "Opener"
+          }
+        },
+        {
+          "id": "block-1772831613339",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832302772-jjzn.mp4",
+            "caption": "Sting 01"
+          }
+        },
+        {
+          "id": "block-1772831613340",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832325254-mej8.mp4",
+            "caption": "Sting 02"
+          }
+        },
+        {
+          "id": "block-1772831613341",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832355409-7uuu.mp4",
+            "caption": "Sting 03"
+          }
+        },
+        {
+          "id": "block-1772831613342",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832374039-lqg5.mp4",
+            "caption": "Sting 04"
+          }
+        },
+        {
+          "id": "block-1772831613343",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832395532-c83j.mp4",
+            "caption": "Sting 05"
+          }
+        },
+        {
+          "id": "block-1772831613344",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832414066-r4vv.mp4",
+            "caption": "Sting 06"
+          }
+        },
+        {
+          "id": "block-1772831613345",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/skynews-arabia/1772832432731-z5ed.mp4",
+            "caption": "Sting 07"
+          }
+        },
+        {
+          "id": "block-1772831613346",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": true,
+      "order": 2,
+      "bgColor": "#4a4a4a",
+      "contentSpacing": 0,
+      "blockRadius": 0,
+      "blockBgColor": "#ffffff",
+      "blockBorderColor": "#fcfcfc",
+      "blockPadding": 18,
+      "blockOpacity": 1
+    },
+    {
+      "id": "proj-1772780998859",
+      "title": "DOMTY",
+      "slug": "domty",
+      "category": "3D Motion",
+      "description": "3D Demo",
+      "thumbnail": "./assets/domty/1772784950908-816i.jpg",
+      "year": "2025",
+      "blocks": [
+        {
+          "id": "block-1772797075250",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/domty/1772797570121-tkmh.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772797075251",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "DOMTY Bites is a new Brand line from DOMTY, its a small baked bite filled with 4 flavors, which is\n(Kinder Cream, Chocolate hazelnuts, Cheese cream, And Hot Cheese).\nThe brief was to create a 10 - 12 sec 3D demo to present the 4 flavors and its their ingredients, Create the packs, product, and ingredients in 3d realistic models."
+          }
+        },
+        {
+          "id": "block-1772797075252",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/domty/1772798098469-xikz.gif",
+            "caption": "Bite 3D model"
+          }
+        },
+        {
+          "id": "block-1772797075253",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/domty/1772798132009-sfd5.gif",
+            "caption": "Pepper / Hazelnut"
+          }
+        },
+        {
+          "id": "block-1772797075254",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/domty/1772798196350-gtor.gif",
+            "caption": "White cheese / Edam cheese models"
+          }
+        },
+        {
+          "id": "block-1772797075255",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/domty/1772798240187-ctge.gif",
+            "caption": "Cheetos / Olives models"
+          }
+        },
+        {
+          "id": "block-1772797075256",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/domty/1772798279800-c620.gif",
+            "caption": "Kinder / Chocolate models"
+          }
+        },
+        {
+          "id": "block-1772797075257",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/domty/1772798305438-sj9s.gif",
+            "caption": "Packs models"
+          }
+        },
+        {
+          "id": "block-1772797075259",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/domty/1772798425952-yhf7.mp4",
+            "caption": "Simulation Preview"
+          }
+        },
+        {
+          "id": "block-1772797075260",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/domty/1772798450036-a0v9.mp4",
+            "caption": "Simulation Preview"
+          }
+        },
+        {
+          "id": "block-1772797075261",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/domty/1772798474458-wowv.mp4",
+            "caption": "Final Output"
+          }
+        },
+        {
+          "id": "block-1772797075262",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": true,
+      "order": 0,
+      "contentSpacing": 0,
+      "bgColor": "#002b80",
+      "password": "1111",
+      "blockOpacity": 1,
+      "blockPadding": 14,
+      "blockRadius": 0,
+      "blockBorderColor": "#033bac",
+      "blockBgColor": "#033bac",
+      "blockTextColor": "#ffffff",
+      "blockHoverColor": "#033bac"
+    },
+    {
+      "id": "proj-1772785469754",
+      "title": "ZEW",
+      "slug": "zew",
+      "category": "3D Motion",
+      "description": "3D Demo",
+      "thumbnail": "./assets/zew/1772786948030-wps2.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1772897419435",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/zew/1772907653200-ixhz.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772897419437",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "A 3D Demo 10 secs, and creating the Packs, ingredients in a realistic way.\nThis project was very challenging in terms of time and deadline, it was supposed to get it done in 10 days as planed, but the deadline changed to get it done in 3- 4 Days. So I changed the pipeline and the work plan, then thankfully i delivered it on time."
+          }
+        },
+        {
+          "id": "block-1772897419436",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/zew/1772908199049-jq2z.jpg",
+              "./assets/zew/1772908202246-ktgd.jpg",
+              "./assets/zew/1772908205980-o9au.jpg",
+              "./assets/zew/1772908208832-g3cb.jpg",
+              "./assets/zew/1772908211919-6iju.jpg",
+              "./assets/zew/1772908214289-ul3a.jpg",
+              "./assets/zew/1772908217468-g9ix.jpg",
+              "./assets/zew/1772908220678-1ux6.jpg",
+              "./assets/zew/1772908223985-47l4.jpg",
+              "./assets/zew/1772908227072-ljyn.jpg",
+              "./assets/zew/1772908230066-rrw1.jpg"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1772897419444",
+          "type": "text-block",
+          "data": {
+            "heading": "3D Models",
+            "body": ""
+          }
+        },
+        {
+          "id": "block-1772897419443",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/zew/1772908936410-gc8m.gif",
+              "./assets/zew/1772908939455-o82d.gif",
+              "./assets/zew/1772908942714-4nah.gif"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1772897419441",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/zew/1772908919018-a86n.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772897419445",
+          "type": "text-block",
+          "data": {
+            "heading": "Final Outputs",
+            "body": ""
+          }
+        },
+        {
+          "id": "block-1772897419438",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/zew/1772908405137-bc15.mp4",
+            "caption": "Option 01"
+          }
+        },
+        {
+          "id": "block-1772897419439",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/zew/1772908431218-mnx0.mp4",
+            "caption": "Option 02"
+          }
+        },
+        {
+          "id": "block-1772897419440",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": true,
+      "order": 1,
+      "contentSpacing": 0,
+      "bgColor": "#8a4c00",
+      "blockPadding": 10,
+      "blockBorderColor": "#8a4c00",
+      "blockRadius": 0,
+      "blockBgColor": "#8a4c00",
+      "blockHoverColor": "#bd008a"
+    },
+    {
+      "id": "proj-1772785469756",
+      "title": "Americana",
+      "slug": "americana",
+      "category": "3D Motion",
+      "description": "TV Ad",
+      "thumbnail": "./assets/americana/1772788306729-5sdz.jpg",
+      "year": "2025",
+      "blocks": [
+        {
+          "id": "block-1772961492565",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/americana/1772961601704-p7zw.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772961492568",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "Write your content here..."
+          }
+        },
+        {
+          "id": "block-1772961492569",
+          "type": "text-block",
+          "data": {
+            "heading": "3D Models",
+            "body": ""
+          }
+        },
+        {
+          "id": "block-1772961492566",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/americana/1772962059018-06ly.gif",
+              "./assets/americana/1772962063243-ek2t.gif",
+              "./assets/americana/1772962065510-96h4.gif",
+              "./assets/americana/1772962146066-0hun.gif"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1772961492567",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/americana/1772962243796-xx11.gif",
+            "caption": "Image caption"
+          }
+        },
+        {
+          "id": "block-1772961492570",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/americana/1772963089049-sr37.mp4",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772961492571",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": true,
+      "order": 3,
+      "contentSpacing": 0,
+      "bgColor": "#0277bd",
+      "blockPadding": 25,
+      "blockBorderColor": "#0580cc",
+      "blockBgColor": "#0580cc",
+      "blockRadius": 0,
+      "password": "1111"
+    },
+    {
+      "id": "proj-1772785469757",
+      "title": "NBK ND",
+      "slug": "nbk-nd",
+      "category": "CG & Editing",
+      "description": "CG/ VFX/Editing Video",
+      "thumbnail": "./assets/nbk-nd/1772791433612-iqiq.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1772897419432",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "This project was a challenging project, because it was not planed from the first time, after the video is done and edited, the client wanted to add a 3d graphical elements to make the video more interesting, the challenge here is this video has a camera movment without any camera trackers, so this video is untraceable while we need to add 3d elements inside the scenes, so we should figure out a way to get it done in a proper way, and this is what happened, I did a multiple process to isolate and stabilize the character then add all what we need using Cinema 4D then merge all together using after effects."
+          }
+        },
+        {
+          "id": "block-1772897419433",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/nbk-nd/1772907290945-yckd.mp4",
+            "caption": "Before & After"
+          }
+        },
+        {
+          "id": "block-1772897419434",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": true
+    },
+    {
+      "id": "proj-1772998430906",
+      "title": "Friday IceCream",
+      "slug": "friday-icecream",
+      "category": "3D Motion",
+      "description": "3D Motion TV Ad",
+      "thumbnail": "./assets/friday-icecream/1772998951635-bngk.jpg",
+      "year": "2024",
+      "blocks": [
+        {
+          "id": "block-1772998430907",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/friday-icecream/1772998556976-70h6.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430908",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "Friday Icecream Egypt, an Egyptian brand, has quickly made its mark in the market with great quality and competitive pricing. In a short time, it has risen to stand alongside the big names in the industry. My kids have fallen in love with their products, and as a proud supporter of local brands, I was inspired to create an unofficial 3D motion ad to express my appreciation and celebrate their success."
+          }
+        },
+        {
+          "id": "block-1772998430910",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/friday-icecream/1772998837106-362i.gif",
+              "./assets/friday-icecream/1772998843638-04u8.gif",
+              "./assets/friday-icecream/1772998860691-w868.gif",
+              "./assets/friday-icecream/1772998867752-3g3t.jpg"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1772998430911",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/friday-icecream/1772998877238-3p3o.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430912",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/Qys-WGk4re8",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430913",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "contentSpacing": 0,
+      "bgColor": "#1ec9d1",
+      "blockBorderColor": "#1ec9d1",
+      "blockRadius": 0
+    },
+    {
+      "id": "proj-1772998430914",
+      "title": "Lavazza Coffee",
+      "slug": "lavazza-coffee",
+      "category": "3D Motion",
+      "description": "3D Motion Demo",
+      "thumbnail": "./assets/lavazza-coffee/1772999079601-kraa.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1772998430915",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/lavazza-coffee/1772999109975-72jm.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430916",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "For this personal project, I created a realistic 3D motion advert for Lavazza coffee. This advert showcases the journey of Lavazza coffee from the roasting process to extraction and final packing, emphasizing the craftsmanship and quality of each step."
+          }
+        },
+        {
+          "id": "block-1772998430917",
+          "type": "text-block",
+          "data": {
+            "heading": "Tools and Techniques",
+            "body": "- Maxon Cinema 4D: Utilized for modeling and animation to create the core visuals of the advert.\n- Redshift Render Engine: Employed to achieve photorealistic rendering, capturing the intricate details and textures of the coffee beans, machinery, and packaging.\n- Houdini: Used for dynamic simulations, including smoke, steam, and liquid coffee effects to add a layer of realism and visual interest to the advert."
+          }
+        },
+        {
+          "id": "block-1772998430918",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Highlights",
+            "body": "- Realistic Roasting Process: Detailed animations of coffee beans being roasted, highlighting the rich, aromatic experience.\n- Extraction Excellence: Smooth transitions and close-ups of the coffee extraction process, showcasing the perfect brew.\n- Packaging Precision: A cinematic view of the final packing , emphasizing Lavazza's commitment to quality and consistency."
+          }
+        },
+        {
+          "id": "block-1772998430919",
+          "type": "text-block",
+          "data": {
+            "heading": "Visual Style",
+            "body": "The advert is rendered in a realistic style, aiming to immerse the viewer in the sensory experience of Lavazza coffee. From the rich, dark tones of the roasted beans to the delicate steam rising from a freshly brewed cup, every detail is crafted to evoke the essence of a premium coffee experience."
+          }
+        },
+        {
+          "id": "block-1772998430920",
+          "type": "text-block",
+          "data": {
+            "heading": "Personal Insight",
+            "body": "This project allowed me to explore and push the boundaries of 3D animation and simulation, combining technical skills with creative storytelling. I aimed to create a visually compelling narrative that not only promotes Lavazza coffee but also celebrates the art of coffee making."
+          }
+        },
+        {
+          "id": "block-1772998430921",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/lavazza-coffee/1772999345873-z5mz.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430922",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/lavazza-coffee/1772999367224-x6o1.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430923",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/lavazza-coffee/1772999387887-eu3w.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430924",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/lavazza-coffee/1772999395438-c3us.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430925",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/hS2g369sL7E",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1772998430926",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "bgColor": "#261608",
+      "contentSpacing": 0,
+      "blockBorderColor": "#221407",
+      "blockBgColor": "#221407",
+      "blockRadius": 0
+    },
+    {
+      "id": "proj-1773057529994",
+      "title": "GOUI Power Bank",
+      "slug": "goui-power-bank",
+      "category": "3D Motion",
+      "description": "3D Motion Video",
+      "thumbnail": "./assets/goui-power-bank/1773057925903-9xbv.jpg",
+      "year": "2023",
+      "blocks": [
+        {
+          "id": "block-1773057529995",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/goui-power-bank/1773057968199-84yq.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057529997",
+          "type": "text-block",
+          "data": {
+            "heading": "Description",
+            "body": "Dive into the future of power with GOUI's cutting-edge power banks. Our latest 3D motion advert showcases the unparalleled technology and design that sets our products apart."
+          }
+        },
+        {
+          "id": "block-1773057529998",
+          "type": "text-block",
+          "data": {
+            "heading": "Video Insight",
+            "body": "This video brings the GOUI power banks to life, highlighting every feature with dynamic 3D motion graphics. Experience the innovation, efficiency, and design excellence in every frame."
+          }
+        },
+        {
+          "id": "block-1773057530001",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/goui-power-bank/1773058514390-lbm5.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530002",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/goui-power-bank/1773058561412-2y2k.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530003",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/goui-power-bank/1773058675226-d1eg.jpg",
+              "./assets/goui-power-bank/1773058678063-adss.jpg",
+              "./assets/goui-power-bank/1773058681614-62uj.jpg",
+              "./assets/goui-power-bank/1773058684842-8a5n.jpg",
+              "./assets/goui-power-bank/1773058688660-4ihn.jpg"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773057530004",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/vCxiaIh87V4",
+            "caption": "Embed caption"
+          }
+        },
+        {
+          "id": "block-1773057530005",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "contentSpacing": 0,
+      "blockRadius": 0,
+      "blockPadding": 12,
+      "blockBgColor": "#001338",
+      "blockBorderColor": "#001338",
+      "bgColor": "#000f2c"
+    },
+    {
+      "id": "proj-1773057530006",
+      "title": "Axe Spray",
+      "slug": "axe-spray",
+      "category": "3D Motion",
+      "description": "3D Animation",
+      "thumbnail": "./assets/axe-spray/1773059819963-p9n1.png",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773057530007",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/axe-spray/1773059316960-8kgh.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530008",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/axe-spray/1773059438460-ip2a.gif",
+              "./assets/axe-spray/1773059449106-tckx.gif",
+              "./assets/axe-spray/1773059459899-h9qk.gif",
+              "./assets/axe-spray/1773059467280-xuxq.gif",
+              "./assets/axe-spray/1773059474049-ecg0.gif",
+              "./assets/axe-spray/1773059483894-v1w9.gif"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773057530009",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/KFPNRSHy-ww",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530010",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "contentSpacing": 0,
+      "blockPadding": 16,
+      "blockRadius": 0,
+      "blockBorderColor": "#121212"
+    },
+    {
+      "id": "proj-1773057530011",
+      "title": "Chocolate Nuts",
+      "slug": "chocolate-nuts",
+      "category": "3D Motion",
+      "description": "3D Motion ",
+      "thumbnail": "./assets/chocolate-nuts/1773060286436-5m08.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773057530012",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/chocolate-nuts/1773060323117-554m.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530013",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/chocolate-nuts/1773060558685-0rlx.gif",
+              "./assets/chocolate-nuts/1773060561834-wtg6.gif",
+              "./assets/chocolate-nuts/1773060566025-egyx.gif",
+              "./assets/chocolate-nuts/1773060569329-zp2m.gif"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773057530014",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "For this personal project, I created a 3D motion sequence that captures the indulgent experience of chocolate-coated crispy corn. This visual narrative highlights the rich textures, smooth chocolate drizzles, and the delicate interplay between light and material."
+          }
+        },
+        {
+          "id": "block-1773057530015",
+          "type": "text-block",
+          "data": {
+            "heading": "Tools and Techniques",
+            "body": "Maxon Cinema 4D – Used for modeling and animation.\nRedshift Render Engine – Enabled photorealistic rendering, refining reflections, subsurface scattering, and material depth.\nHoudini Simulations – Utilized for dynamic simulations, particularly for fluid-like chocolate, ensuring natural, organic motion."
+          }
+        },
+        {
+          "id": "block-1773057530016",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Highlights",
+            "body": "Chocolate Dynamics – The glossy liquid motion of chocolate melting over the crispy corn creates an irresistible visual effect.\nTexture Fidelity – Detailed displacement mapping brings out the crunch and porous texture of the crispy corn.\nLighting Mastery – Carefully tuned HDR lighting enhances reflections and depth, emphasizing the interplay between softness and crisp details."
+          }
+        },
+        {
+          "id": "block-1773057530017",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/stKLnpPW8r4",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530018",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "bgColor": "#2a0e08",
+      "blockBorderColor": "#311610",
+      "blockPadding": 20,
+      "blockRadius": 0,
+      "contentSpacing": 0
+    },
+    {
+      "id": "proj-1773057530019",
+      "title": "World Of colors",
+      "slug": "world-of-colors",
+      "category": "3D Motion",
+      "description": "3D Motion",
+      "thumbnail": "./assets/world-of-colors/1773061994632-4p4q.png",
+      "year": "2024",
+      "blocks": [
+        {
+          "id": "block-1773057530020",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/world-of-colors/1773062008460-mvy0.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530021",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "Proud to share my latest 3D motion video! Using SideFX Houdini FX for simulations, Maxon Cinema 4D and Redshift for rendering, and Adobe After Effects for post-production, I brought the dynamic world of colors and materials to life. Every brush stroke makes a difference, reflecting the essence of our world."
+          }
+        },
+        {
+          "id": "block-1773057530022",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/world-of-colors/1773062228810-hnkd.gif",
+              "./assets/world-of-colors/1773062231427-mmcd.gif",
+              "./assets/world-of-colors/1773062236011-q6xq.gif",
+              "./assets/world-of-colors/1773062238913-7ubs.gif"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773057530023",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/world-of-colors/1773062255543-vmrt.gif",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530024",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/am8l1pVqRkM",
+            "caption": "Embed caption"
+          }
+        },
+        {
+          "id": "block-1773057530025",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "contentSpacing": 0,
+      "blockRadius": 0,
+      "blockPadding": 17,
+      "blockBorderColor": "#121212"
+    },
+    {
+      "id": "proj-1773057530026",
+      "title": "Water Bottle",
+      "slug": "water-bottle",
+      "category": "3D Motion",
+      "description": "3D Motion",
+      "thumbnail": "./assets/water-bottle/1773062598690-vrbz.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773057530027",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/water-bottle/1773062617378-6xge.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530028",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/water-bottle/1773062857628-2ieb.gif",
+              "./assets/water-bottle/1773062861178-7eni.gif"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773057530029",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/bvW_qEpKOlM",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773057530030",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "blockBgColor": "#2f4866",
+      "bgColor": "#334e6c",
+      "contentSpacing": 0,
+      "blockRadius": 0,
+      "blockPadding": 21,
+      "blockBorderColor": "#2f4866"
+    },
+    {
+      "id": "proj-1773595294936",
+      "title": "Freshly Water",
+      "slug": "freshly-water",
+      "category": "3D Motion",
+      "description": "3D Motion Demo",
+      "thumbnail": "./assets/freshly-water/1773595912980-8spy.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773595294938",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/freshly-water/1773595988410-baqi.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294939",
+          "type": "text-block",
+          "data": {
+            "heading": "Project Overview",
+            "body": "Freshly Water is a new line from FRESHLY brand, the purpose from the demo is showing \nthe new bottle design."
+          }
+        },
+        {
+          "id": "block-1773595294940",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/freshly-water/1773596243068-70iz.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294941",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/freshly-water/1773596263273-en6l.mp4",
+            "caption": "Final Output"
+          }
+        },
+        {
+          "id": "block-1773595294942",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/freshly-water/1773596291266-o8zf.mp4",
+            "caption": "Breakdown"
+          }
+        },
+        {
+          "id": "block-1773595294943",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "contentSpacing": 0,
+      "bgColor": "#005a8c",
+      "blockBorderColor": "#006394",
+      "blockBgColor": "#006394",
+      "blockOpacity": 0,
+      "blockRadius": 0,
+      "blockPadding": 12
+    },
+    {
+      "id": "proj-1773595294944",
+      "title": "Freshly Peanut butter",
+      "slug": "freshly-peanut-butter",
+      "category": "3D Motion",
+      "description": "3D motion Demo",
+      "thumbnail": "./assets/freshly-peanut-butter/1773596547216-2jr4.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773595294945",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/freshly-peanut-butter/1773596566710-xkeg.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294946",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/freshly-peanut-butter/1773596676513-4ciq.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294947",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/freshly-peanut-butter/1773596687915-bekr.jpg",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294948",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/freshly-peanut-butter/1773596698894-lq1t.jpg",
+            "caption": "Image caption"
+          }
+        },
+        {
+          "id": "block-1773595294949",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/freshly-peanut-butter/1773596754623-ha99.mp4",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294950",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "contentSpacing": 0,
+      "bgColor": "#da9631",
+      "blockBorderColor": "#db9937",
+      "blockRadius": 0,
+      "blockPadding": 0
+    },
+    {
+      "id": "proj-1773595294951",
+      "title": "JUDAM Washing Machine",
+      "slug": "judam-washing-machine",
+      "category": "3D Motion",
+      "description": "3D Motion Demo",
+      "thumbnail": "./assets/judam-washing-machine/1773596945284-fel1.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773595294953",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/judam-washing-machine/1773596977232-r1gy.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294954",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/judam-washing-machine/1773596988636-nfy6.jpg",
+              "./assets/judam-washing-machine/1773596996542-juja.jpg",
+              "./assets/judam-washing-machine/1773597000876-qos9.jpg",
+              "./assets/judam-washing-machine/1773597006485-4nyo.jpg",
+              "./assets/judam-washing-machine/1773597016342-zhqy.jpg"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773595294955",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/judam-washing-machine/1773597029854-mamu.jpg",
+              "./assets/judam-washing-machine/1773597032296-jvjm.jpg",
+              "./assets/judam-washing-machine/1773597035396-fhta.jpg",
+              "./assets/judam-washing-machine/1773597039384-qn0n.jpg",
+              "./assets/judam-washing-machine/1773597043322-o7nl.jpg",
+              "./assets/judam-washing-machine/1773597045827-qeko.jpg"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773595294956",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/dNMMogDzIGE?si=yNfoMOAeJGK98dyf",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294957",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false
+    },
+    {
+      "id": "proj-1773595294958",
+      "title": "Fried Chicken Egypt",
+      "slug": "fried-chicken-egypt",
+      "category": "Social Media Post",
+      "description": "3D Motion Social Media Post",
+      "thumbnail": "./assets/fried-chicken-egypt/1773597277189-cp1l.png",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773595294959",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/fried-chicken-egypt/1773597326588-kl59.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294960",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/fried-chicken-egypt/1773597369191-kui5.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294962",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/KRT1IQmnwhk?si=WuCIptUQwxw7wC9I",
+            "caption": "Embed caption"
+          }
+        },
+        {
+          "id": "block-1773595294963",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "contentSpacing": 0,
+      "blockBorderColor": "#121212",
+      "blockRadius": 0,
+      "blockPadding": 27,
+      "blockHoverColor": "#b3005f"
+    },
+    {
+      "id": "proj-1773595294964",
+      "title": "Luggage Bag Showcase",
+      "slug": "luggage-bag-showcase",
+      "category": "3D Motion",
+      "description": "3D Motion",
+      "thumbnail": "./assets/luggage-bag-showcase/1773597731491-k6t6.png",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773595294966",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/luggage-bag-showcase/1773597761793-fk55.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773595294968",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/luggage-bag-showcase/1773597778749-2uiy.jpg",
+              "./assets/luggage-bag-showcase/1773597780917-pvfr.jpg",
+              "./assets/luggage-bag-showcase/1773597785761-5zzc.jpg",
+              "./assets/luggage-bag-showcase/1773597788055-pvev.jpg",
+              "./assets/luggage-bag-showcase/1773597794805-s7a6.jpg"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773595294970",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/luggage-bag-showcase/1773597828295-t8fd.mp4",
+            "caption": "Breakdown"
+          }
+        },
+        {
+          "id": "block-1773595294971",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/64TZQBWeV1A?si=wrN0vBiynrVX3Cke",
+            "caption": "Embed caption"
+          }
+        },
+        {
+          "id": "block-1773595294972",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "blockRadius": 0,
+      "blockPadding": 27,
+      "bgColor": "#101520",
+      "blockBorderColor": "#171c27",
+      "contentSpacing": 0
+    },
+    {
+      "id": "proj-1773599428540",
+      "title": "ROXI Chocolate",
+      "slug": "roxi-chocolate",
+      "category": "3D Motion",
+      "description": "3D Motion",
+      "thumbnail": "./assets/roxi-chocolate/1773600092019-vb2u.jpg",
+      "year": "2026",
+      "blocks": [
+        {
+          "id": "block-1773599428541",
+          "type": "single-image",
+          "data": {
+            "url": "./assets/roxi-chocolate/1773600133163-g5n3.png",
+            "caption": ""
+          }
+        },
+        {
+          "id": "block-1773599428542",
+          "type": "image-grid",
+          "data": {
+            "images": [
+              "./assets/roxi-chocolate/1773600143126-c9g1.jpg",
+              "./assets/roxi-chocolate/1773600150032-qyj7.jpg",
+              "./assets/roxi-chocolate/1773600157108-oyl8.jpg",
+              "./assets/roxi-chocolate/1773600162831-v7ds.jpg"
+            ],
+            "caption": "Image grid"
+          }
+        },
+        {
+          "id": "block-1773599428543",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/roxi-chocolate/1773600174340-ctpd.mp4",
+            "caption": "Breakdown"
+          }
+        },
+        {
+          "id": "block-1773599428544",
+          "type": "fullwidth-video",
+          "data": {
+            "url": "./assets/roxi-chocolate/1773600183387-pq24.mp4",
+            "caption": "Breakdown"
+          }
+        },
+        {
+          "id": "block-1773599428545",
+          "type": "vimeo-embed",
+          "data": {
+            "url": "https://youtu.be/qiJN_qdavcY?si=dnjoMOAQYGIZFe2R",
+            "caption": "Embed caption"
+          }
+        },
+        {
+          "id": "block-1773599428546",
+          "type": "text-block",
+          "data": {
+            "heading": "Thank You",
+            "body": ""
+          }
+        }
+      ],
+      "section": "mywork",
+      "showInHero": false,
+      "blockBgColor": "#451067",
+      "bgColor": "#430e65",
+      "blockBorderColor": "#451067",
+      "blockHoverColor": "#c665cd",
+      "blockRadius": 0,
+      "blockPadding": 11,
+      "contentSpacing": 0
+    }
+  ],
+  "contactLabel": "Get in Touch",
+  "contactTitle": "Let's create\nsomething together.",
+  "contactEmail": "Mohamed.jozef@hotmail.com",
+  "footerCopyright": "© 2025 MohamedJozef",
+  "footerSocials": [
+    {
+      "id": "social-1",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/mohamed.jozef/"
+    },
+    {
+      "id": "social-3",
+      "label": "Behance",
+      "url": "https://www.behance.net/mohamedjozef"
+    },
+    {
+      "id": "social-1772611615225",
+      "label": "Linkedin",
+      "url": "https://www.linkedin.com/in/mohamedjozef/"
+    }
+  ],
+  "siteTitle": "MohamedJozef",
+  "siteDescription": "Motion designer crafting visual stories.",
+  "siteKeywords": "motion design, animation, 3d, visual effects",
+  "siteAuthor": "mohamedjozef",
+  "siteFavicon": "./assets/site-assets/1773599452591-et74.ico",
+  "siteOgImage": "./assets/site-assets/1773599648264-k21g.jpg",
+  "pages": [
+    {
+      "id": "hero",
+      "label": "Hero",
+      "type": "section"
+    },
+    {
+      "id": "projects",
+      "label": "Selected Work",
+      "type": "section"
+    },
+    {
+      "id": "mywork",
+      "label": "My Work",
+      "type": "section"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "type": "section"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "type": "section"
+    }
+  ],
+  "textStyles": {
+    "block-1772702389698-body": {
+      "textAlign": "center"
+    },
+    "block-1772702389698-heading": {
+      "textAlign": "center"
+    },
+    "block-1772702389702-heading": {
+      "textAlign": "center"
+    },
+    "block-1772766655453-heading": {
+      "textAlign": "center"
+    },
+    "block-1772766655453-body": {
+      "textAlign": "center"
+    },
+    "block-1772766655454-caption": {
+      "fontWeight": "400",
+      "color": "hsl(0, 0%, 55%)"
+    },
+    "block-1772766655463-heading": {
+      "textAlign": "center"
+    },
+    "block-1772797075251-heading": {
+      "textAlign": "center"
+    },
+    "block-1772797075251-body": {
+      "textAlign": "center"
+    },
+    "block-1772797075262-heading": {
+      "textAlign": "center"
+    },
+    "block-1772831613337-heading": {
+      "textAlign": "center",
+      "color": "#000000"
+    },
+    "block-1772831613337-body": {
+      "textAlign": "center",
+      "color": "#000000"
+    },
+    "proj-1772780998858-title": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "proj-1772780998858-category": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772831613338-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613339-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613340-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613341-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613342-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613343-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613344-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613345-vcaption": {
+      "color": "#000000",
+      "fontSize": "25px",
+      "fontWeight": "700"
+    },
+    "block-1772831613346-heading": {
+      "textAlign": "center",
+      "color": "#000000",
+      "fontSize": "30px"
+    },
+    "proj-1772780998858-desc": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "hero-scroll": {
+      "color": "#be005a"
+    },
+    "proj-1772780998859-category": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075261-vcaption": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075260-vcaption": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075259-vcaption": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075257-caption": {
+      "fontSize": "16px",
+      "color": "hsl(0, 0%, 92%)",
+      "fontWeight": "400"
+    },
+    "block-1772797075256-caption": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075255-caption": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075254-caption": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075253-caption": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772797075252-caption": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772897419432-body": {
+      "textAlign": "center"
+    },
+    "block-1772897419432-heading": {
+      "textAlign": "center"
+    },
+    "block-1772897419434-heading": {
+      "textAlign": "center"
+    },
+    "proj-1772785469754-desc": {
+      "fontWeight": "700",
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "proj-1772785469754-category": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772897419437-heading": {
+      "textAlign": "center"
+    },
+    "block-1772897419437-body": {
+      "textAlign": "center"
+    },
+    "block-1772897419438-vcaption": {
+      "color": "hsl(0, 0%, 92%)",
+      "fontWeight": "700"
+    },
+    "block-1772897419439-vcaption": {
+      "fontWeight": "700",
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772897419440-heading": {
+      "textAlign": "center",
+      "fontWeight": "700"
+    },
+    "block-1772897419444-heading": {
+      "textAlign": "center"
+    },
+    "block-1772897419445-heading": {
+      "textAlign": "center",
+      "fontWeight": "700"
+    },
+    "proj-1772785469756-category": {
+      "color": "hsl(0, 0%, 92%)",
+      "fontWeight": "700"
+    },
+    "proj-1772785469756-desc": {
+      "color": "hsl(0, 0%, 92%)",
+      "fontWeight": "700"
+    },
+    "block-1772961492568-heading": {
+      "textAlign": "center"
+    },
+    "block-1772961492568-body": {
+      "textAlign": "center"
+    },
+    "block-1772961492569-heading": {
+      "textAlign": "center"
+    },
+    "proj-1772998430906-category": {
+      "fontWeight": "700",
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "proj-1772998430906-desc": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772998430908-body": {
+      "textAlign": "center",
+      "color": "#1d2727"
+    },
+    "block-1772998430908-heading": {
+      "textAlign": "center",
+      "color": "#1d2727"
+    },
+    "block-1772998430913-heading": {
+      "textAlign": "center",
+      "fontWeight": "700",
+      "color": "#1d2727"
+    },
+    "block-1772998430916-body": {
+      "textAlign": "center"
+    },
+    "block-1772998430916-heading": {
+      "textAlign": "center"
+    },
+    "block-1772998430917-heading": {
+      "textAlign": "center"
+    },
+    "block-1772998430917-body": {
+      "textAlign": "center"
+    },
+    "block-1772998430918-heading": {
+      "textAlign": "center"
+    },
+    "block-1772998430918-body": {
+      "textAlign": "center"
+    },
+    "block-1772998430919-heading": {
+      "textAlign": "center"
+    },
+    "block-1772998430919-body": {
+      "textAlign": "center"
+    },
+    "block-1772998430920-heading": {
+      "textAlign": "center"
+    },
+    "block-1772998430920-body": {
+      "textAlign": "center"
+    },
+    "block-1772998430926-heading": {
+      "textAlign": "center"
+    },
+    "proj-1773057529994-category": {
+      "fontWeight": "700",
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "proj-1773057529994-desc": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1773057529996-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057529996-body": {
+      "textAlign": "center"
+    },
+    "block-1773057529997-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057529997-body": {
+      "textAlign": "center"
+    },
+    "block-1773057529998-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057529998-body": {
+      "textAlign": "center"
+    },
+    "block-1773057529999-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057529999-body": {
+      "textAlign": "center"
+    },
+    "block-1773057530005-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057530010-heading": {
+      "textAlign": "center"
+    },
+    "proj-1773057530011-category": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1773057530014-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057530014-body": {
+      "textAlign": "center"
+    },
+    "block-1773057530015-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057530015-body": {
+      "textAlign": "center"
+    },
+    "block-1773057530016-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057530016-body": {
+      "textAlign": "center"
+    },
+    "block-1773057530018-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057530021-body": {
+      "textAlign": "center"
+    },
+    "block-1773057530021-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057530025-heading": {
+      "textAlign": "center"
+    },
+    "block-1773057530030-heading": {
+      "textAlign": "center"
+    },
+    "block-1773595294939-heading": {
+      "textAlign": "center"
+    },
+    "block-1773595294939-body": {
+      "textAlign": "center"
+    },
+    "block-1773595294941-vcaption": {
+      "color": "#ffffff",
+      "fontWeight": "700"
+    },
+    "block-1773595294942-vcaption": {
+      "color": "hsl(0, 0%, 92%)",
+      "fontWeight": "700"
+    },
+    "block-1773595294943-heading": {
+      "textAlign": "center",
+      "fontWeight": "700"
+    },
+    "proj-1773595294944-desc": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "proj-1773595294944-category": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1773595294950-heading": {
+      "textAlign": "center"
+    },
+    "block-1773595294957-heading": {
+      "textAlign": "center"
+    },
+    "proj-1773595294951-category": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1773595294963-heading": {
+      "textAlign": "center"
+    },
+    "proj-1773595294958-category": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1773595294972-heading": {
+      "textAlign": "center"
+    },
+    "block-1773598634511-heading": {
+      "textAlign": "center"
+    },
+    "block-1773598634512-heading": {
+      "textAlign": "center"
+    },
+    "block-1773598634514-heading": {
+      "textAlign": "center"
+    },
+    "block-1773598634516-heading": {
+      "textAlign": "center"
+    },
+    "block-1773599428546-heading": {
+      "textAlign": "center"
+    },
+    "proj-1773599428540-category": {
+      "color": "hsl(0, 0%, 92%)",
+      "fontWeight": "700"
+    },
+    "proj-1773599428540-desc": {
+      "color": "hsl(0, 0%, 92%)"
+    },
+    "block-1772961492571-heading": {
+      "textAlign": "center"
+    },
+    "block-1772961492570-vcaption": {
+      "color": "hsl(0, 0%, 92%)"
+    }
+  }
+}
